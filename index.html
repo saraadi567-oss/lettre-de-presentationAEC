@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara | Présentation Interactive</title>
+    
+    <style>
+        :root {
+            --accent-color: #000;
+            --text-light: #666;
+            --bg-overlay: rgba(255, 255, 255, 0.7);
+        }
+
+        body {
+            background-image: url("Nouveau-projet-95.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            color: white;
+            overflow: hidden; /* Empêche le scroll inutile sur PC */
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Menu */
+        nav {
+            position: fixed;
+            top: 50px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            z-index: 1000;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: 'Helvetica', sans-serif;
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: white;
+            padding-bottom: 5px;
+            border-bottom: 1px solid transparent;
+            transition: all 0.4s ease;
+        }
+
+        nav button.active-link {
+            color: white;
+            border-bottom: 1px solid var(--accent-color);
+        }
+
+        /* Sections */
+        .section-contenu {
+            width: 90%;
+            max-width: 700px;
+            text-align: center;
+            display: none;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        #ia.section-contenu,
+        #projet.section-contenu {
+            max-height: calc(100vh - 240px);
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .active-section { display: block; }
+
+        h1 { font-size: 3.5rem; font-style: italic; font-weight: normal; margin: 10px 0; color: white; }
+        h2 { font-family: 'Helvetica', sans-serif; font-size: 0.7rem; letter-spacing: 5px; text-transform: uppercase; color: white; }
+        p { font-size: 1.1rem; line-height: 1.8; color: white; max-width: 500px; margin: 0 auto; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            position: fixed;
+            bottom: 30px;
+            width: 100%;
+            text-align: center;
+            font-family: 'Helvetica', sans-serif;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: white;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <button onclick="changerOnglet('presentation', this)" class="active-link">Moi</button>
+        <button onclick="changerOnglet('ia', this)">L'IA</button>
+        <button onclick="changerOnglet('projet', this)">L'ILLUSION DE LA MATIÈRE</button>
+    </nav>
+
+    <div class="container">
+        <section id="presentation" class="section-contenu active-section">
+            <h2>Introduction</h2>
+            <h1>Sara</h1>
+            <p>Je suis une rêveuse qui chasse la liberté. Celle qui utilise la science et l’art comme outil de compréhension pour la conscience. La créativité qui m’habite et qui imprègne ce qui nous entoure est ma vision de la base de tout. L’origine qui nous fait avancer. J’ai toujours réfléchi que dans mon monde physique, il existe une intersectualité qui ressemble à un point noir. Il ressemble à l’origine du monde. Tout, si rétracté, serait un point. La singularité. De l’infini à l’atome. Albert Einstein a détrôné ma théorie la semaine passée en lisant un livre qui expliquait la relativité.</p>
+        </section>
+
+        <section id="ia" class="section-contenu">
+            <h2>Vision</h2>
+            <h1>L'Humain & l'IA</h1>
+            <p>C’est le commencement d’une question existentielle pour l’humanité : qu’est-ce que l’intelligence artificielle apporte à la société, qu'elle soit ancienne ou moderne ?
+
+Comme toute question existentielle, c’est un mystère auquel le temps donnera une réponse où la dualité sera présente. La montée exponentielle de cet outil, qui deviendra peut-être une entité technologique, sera sur mon chemin. Avec ce programme scolaire, je porterai une compréhension qui touche l’aspect technique de cette révolution. Ce qui me fascine, c’est justement l’intelligence du sujet.
+
+L’être humain connaît une nouvelle ère.</p>
+        </section>
+
+        <section id="projet" class="section-contenu">
+            <h2>L'ILLUSION DE LA MATIÈRE</h2>
+            <h1>Quand la littérature rencontre l'intelligence artificielle</h1>
+            <p>« En tant qu’autrice pour un projet multifacettes qui porte le nom de « La fatiguée du Québec : je suis une princesse intergalactique », je compte me démarquer en faisant voyager mon écriture et en utilisant des aspects de votre programme pour faire évoluer mes compétences. Je viens tout juste de développer mes compétences en programmation avec des langages comme Python, pour justement en apprendre plus sur le machine learning et le deep learning.
+
+Mon intérêt pour l’IA a commencé quand j’ai découvert une aisance à communiquer avec l’intelligence artificielle traditionnelle et à en trier les informations. Poser mes questions m’a fait lire une quantité imposante de données qui ont stimulé les facettes de ma propre intelligence. Avec mon apprentissage de Python qui se termine sous peu, je veux pousser mes connaissances plus loin.
+
+Avec mon écriture, j’aimerais créer l’extension vivante d’un manuscrit autobiographique, « La Fatiguée du Québec », écrit par moi-même de manière anonyme, et y intégrer plusieurs acteurs qui ont tous des parcours de vie marqués par la persévérance. Le projet explore la frontière entre la physique, la philosophie, la biologie, l’intelligence artificielle et la reconnexion humaine. C'est une expérience où les récits de vie deviennent les lois physiques de l'espace. Le but est de faire un voyage des cinq sens où la personne qui vit l'expérience se trouve en immersion dans la vie de quelqu'un d’autre. Pour y ajouter la magie de l’IA, je souhaite rendre la lecture interactive, c’est-à-dire poser des questions philosophiques et des affirmations où l'on sent une interaction lucide. L’intelligence artificielle devient le 6e sens. Chaque salle sera représentée par un état mental. Pour moi, c’est un projet de vie. Le défi est de fusionner l’illusion de la matière, les histoires d’une autobiographie et le financement de ma vision tout en étant réaliste. Aussi, l’important pour moi est l’éducation, qu’elle porte sur l’intelligence artificielle ou sur la société.
+
+J’espère vous faire comprendre que je compte utiliser ce programme intensif en tant que levier, qu’il soit intellectuel ou personnel »</p>
+        </section>
+    </div>
+
+    <footer>© 2026 — Sara</footer>
+
+    <script>
+        function changerOnglet(idCible, elementClique) {
+            // Gestion des sections
+            document.querySelectorAll('.section-contenu').forEach(s => s.classList.remove('active-section'));
+            document.getElementById(idCible).classList.add('active-section');
+
+            // Gestion du style du menu
+            document.querySelectorAll('nav button').forEach(b => b.classList.remove('active-link'));
+            elementClique.classList.add('active-link');
+        }
+    </script>
+</body>
+</html>
